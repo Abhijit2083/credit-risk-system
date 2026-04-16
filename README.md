@@ -16,6 +16,10 @@ This project builds an end-to-end machine learning system to predict loan defaul
 
 Predict whether a customer will default on a loan and optimize decisions to maximize financial profit instead of just model accuracy.
 
+## Dataset link
+
+https://www.kaggle.com/datasets/wordsforthewise/lending-club
+
 ## Approach
 
 1. Data Cleaning and Feature Engineering
